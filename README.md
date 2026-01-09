@@ -43,6 +43,17 @@ The Power BI dashboard provides:
 - Rider type analysis
 - Interactive filters for deeper exploration
 
+### Overview
+<img width="1166" height="607" alt="Image" src="https://github.com/user-attachments/assets/e0c5a1f5-afb3-4e6d-ba12-92b5b628567f" />
+
+### 2021 overview
+<img width="1163" height="582" alt="Image" src="https://github.com/user-attachments/assets/c44d0a20-3ffb-486d-bee3-24aa77d747fe" />
+
+### 2022 overview
+<img width="1162" height="576" alt="Image" src="https://github.com/user-attachments/assets/debbb755-5358-4753-bf70-42249c3cc4e2" />
+
+
+
 
 
 ---
@@ -65,3 +76,4 @@ alone.
 ## Author
 **Salam Azeez Kehinde**  
 Finance & Data Analyst  
+
